@@ -214,6 +214,48 @@ jobs:
             echo "已把 $LATEST 标记为 latest"
           fi
 
+      - name: 发布稳定下载别名
+        if: ${{ env.RELEASE_LIMIT != '0' }}
+        run: |
+          set -euo pipefail
+          LATEST=$(gh api --paginate "repos/${UPSTREAM}/releases?per_page=100" | jq -r 'first(.[] | select(.prerelease == false and .draft == false) | .tag_name) // ""')
+          if [ -z "$LATEST" ]; then
+            echo "没有最新正式 Release，跳过稳定别名"
+            exit 0
+          fi
+          if ! gh release view "$LATEST" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "最新 Release 尚未同步，跳过稳定别名"
+            exit 0
+          fi
+          NAMES=$(gh release view "$LATEST" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')
+          PICK=""
+          for n in $NAMES; do
+            case "$n" in *.apk) ;; *) continue ;; esac
+            low=$(printf '%s' "$n" | tr '[:upper:]' '[:lower:]')
+            case "$low" in *wear*|*x86_64*|*riscv64*|*armeabi-v7a*) continue ;; esac
+            case "$low" in
+              *arm64-v8a*|*universal*)
+                case "$low" in *spoofed*) ;; *) PICK="$n"; break ;; esac ;;
+            esac
+          done
+          if [ -z "$PICK" ]; then
+            for n in $NAMES; do
+              case "$n" in *.apk) ;; *) continue ;; esac
+              low=$(printf '%s' "$n" | tr '[:upper:]' '[:lower:]')
+              case "$low" in *wear*|*x86_64*|*riscv64*|*armeabi-v7a*|*spoofed*) continue ;; esac
+              PICK="$n"; break
+            done
+          fi
+          if [ -z "$PICK" ]; then
+            echo "未找到可发布的管理器 APK"
+            exit 1
+          fi
+          rm -rf /tmp/stable-apk && mkdir -p /tmp/stable-apk
+          gh release download "$LATEST" -R "$GITHUB_REPOSITORY" -p "$PICK" -D /tmp/stable-apk --clobber
+          cp "/tmp/stable-apk/$PICK" "/tmp/stable-apk/moonroot-manager.apk"
+          gh release upload "$LATEST" /tmp/stable-apk/moonroot-manager.apk -R "$GITHUB_REPOSITORY" --clobber
+          echo "稳定下载别名已发布：$LATEST/$PICK -> moonroot-manager.apk"
+
       # ── 4. 保活 ───────────────────────────────────────────────
       # GitHub 会在仓库连续 60 天没有任何提交时自动停掉定时任务。
       # 上游本身就不动的话，这里补一个空提交把计时器按回去（rsync 已排除这个文件）。
