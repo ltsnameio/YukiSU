@@ -1,0 +1,1376 @@
+[
+  {
+    "id": "androidx",
+    "name": "AndroidX / Jetpack Compose",
+    "license": "Apache-2.0",
+    "source": "https://android.googlesource.com/platform/frameworks/support/",
+    "texts": [
+      "Apache-2.0.txt",
+      "YukiSU-modifications.txt"
+    ],
+    "artifacts": [
+      "androidx.activity:activity-compose",
+      "androidx.activity:activity-ktx",
+      "androidx.activity:activity",
+      "androidx.annotation:annotation-experimental",
+      "androidx.annotation:annotation-jvm",
+      "androidx.appcompat:appcompat-resources",
+      "androidx.appcompat:appcompat",
+      "androidx.arch.core:core-common",
+      "androidx.arch.core:core-runtime",
+      "androidx.autofill:autofill",
+      "androidx.browser:browser",
+      "androidx.cardview:cardview",
+      "androidx.collection:collection-jvm",
+      "androidx.collection:collection-ktx",
+      "androidx.compose.animation:animation-android",
+      "androidx.compose.animation:animation-core-android",
+      "androidx.compose.animation:animation-graphics-android",
+      "androidx.compose.foundation:foundation-android",
+      "androidx.compose.foundation:foundation-layout-android",
+      "androidx.compose.material3:material3-android",
+      "androidx.compose.material3:material3-ripple-android",
+      "androidx.compose.material:material-icons-core-android",
+      "androidx.compose.material:material-icons-extended-android",
+      "androidx.compose.material:material-ripple-android",
+      "androidx.compose.runtime:runtime-android",
+      "androidx.compose.runtime:runtime-annotation-android",
+      "androidx.compose.runtime:runtime-retain-android",
+      "androidx.compose.runtime:runtime-saveable-android",
+      "androidx.compose.ui:ui-android",
+      "androidx.compose.ui:ui-geometry-android",
+      "androidx.compose.ui:ui-graphics-android",
+      "androidx.compose.ui:ui-test-manifest",
+      "androidx.compose.ui:ui-text-android",
+      "androidx.compose.ui:ui-tooling-android",
+      "androidx.compose.ui:ui-tooling-data-android",
+      "androidx.compose.ui:ui-tooling-preview-android",
+      "androidx.compose.ui:ui-unit-android",
+      "androidx.compose.ui:ui-util-android",
+      "androidx.concurrent:concurrent-futures",
+      "androidx.constraintlayout:constraintlayout-solver",
+      "androidx.constraintlayout:constraintlayout",
+      "androidx.coordinatorlayout:coordinatorlayout",
+      "androidx.core:core-ktx",
+      "androidx.core:core-viewtree",
+      "androidx.core:core",
+      "androidx.cursoradapter:cursoradapter",
+      "androidx.customview:customview-poolingcontainer",
+      "androidx.customview:customview",
+      "androidx.documentfile:documentfile",
+      "androidx.drawerlayout:drawerlayout",
+      "androidx.dynamicanimation:dynamicanimation",
+      "androidx.emoji2:emoji2-views-helper",
+      "androidx.emoji2:emoji2",
+      "androidx.exifinterface:exifinterface",
+      "androidx.fragment:fragment",
+      "androidx.graphics:graphics-path",
+      "androidx.graphics:graphics-shapes-android",
+      "androidx.interpolator:interpolator",
+      "androidx.lifecycle:lifecycle-common-java8",
+      "androidx.lifecycle:lifecycle-common-jvm",
+      "androidx.lifecycle:lifecycle-livedata-core-ktx",
+      "androidx.lifecycle:lifecycle-livedata-core",
+      "androidx.lifecycle:lifecycle-livedata-ktx",
+      "androidx.lifecycle:lifecycle-livedata",
+      "androidx.lifecycle:lifecycle-process",
+      "androidx.lifecycle:lifecycle-runtime-android",
+      "androidx.lifecycle:lifecycle-runtime-compose-android",
+      "androidx.lifecycle:lifecycle-runtime-ktx-android",
+      "androidx.lifecycle:lifecycle-service",
+      "androidx.lifecycle:lifecycle-viewmodel-android",
+      "androidx.lifecycle:lifecycle-viewmodel-compose-android",
+      "androidx.lifecycle:lifecycle-viewmodel-ktx",
+      "androidx.lifecycle:lifecycle-viewmodel-savedstate-android",
+      "androidx.lifecycle:lifecycle-viewmodel",
+      "androidx.loader:loader",
+      "androidx.navigation:navigation-common-android",
+      "androidx.navigation:navigation-compose-android",
+      "androidx.navigation:navigation-runtime-android",
+      "androidx.navigationevent:navigationevent-android",
+      "androidx.navigationevent:navigationevent-compose-android",
+      "androidx.profileinstaller:profileinstaller",
+      "androidx.recyclerview:recyclerview",
+      "androidx.resourceinspection:resourceinspection-annotation",
+      "androidx.savedstate:savedstate-android",
+      "androidx.savedstate:savedstate-compose-android",
+      "androidx.savedstate:savedstate-ktx",
+      "androidx.startup:startup-runtime",
+      "androidx.swiperefreshlayout:swiperefreshlayout",
+      "androidx.tracing:tracing",
+      "androidx.transition:transition",
+      "androidx.vectordrawable:vectordrawable-animated",
+      "androidx.vectordrawable:vectordrawable",
+      "androidx.versionedparcelable:versionedparcelable",
+      "androidx.viewpager2:viewpager2",
+      "androidx.viewpager:viewpager",
+      "androidx.webkit:webkit",
+      "androidx.window:window-core-android",
+      "androidx.window:window"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "yukifb",
+    "name": "YukiFB",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/YukiFB",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.rouyashiki:yukifb"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "yukifb-hex",
+    "name": "YukiFB Hex",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/YukiFB",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.rouyashiki:yukifb-hex"
+    ],
+    "evidence": "Maven Central POM declares Apache-2.0; the repository LICENSE is embedded in the AAR and collected during every build."
+  },
+  {
+    "id": "libsu",
+    "name": "libsu",
+    "license": "Apache-2.0",
+    "source": "https://github.com/topjohnwu/libsu/tree/6.0.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.github.topjohnwu.libsu:core",
+      "com.github.topjohnwu.libsu:io",
+      "com.github.topjohnwu.libsu:nio",
+      "com.github.topjohnwu.libsu:service"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "ucrop",
+    "name": "uCrop",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Yalantis/uCrop/tree/2.2.11",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.github.yalantis:ucrop"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "accompanist",
+    "name": "Accompanist Drawable Painter",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/accompanist",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.accompanist:accompanist-drawablepainter"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "material",
+    "name": "Material Components for Android",
+    "license": "Apache-2.0",
+    "source": "https://github.com/material-components/material-components-android/tree/1.12.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.android.material:material"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "material-color-utilities",
+    "name": "MaterialKolor Color Utilities",
+    "license": "MIT AND Apache-2.0",
+    "source": "https://github.com/jordond/MaterialKolor",
+    "texts": [
+      "MaterialKolor-MIT.txt",
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.materialkolor:material-color-utilities-android"
+    ],
+    "evidence": "The published POM identifies the MaterialKolor MIT license and the upstream Material Color Utilities Apache license."
+  },
+  {
+    "id": "poko",
+    "name": "Poko Annotations",
+    "license": "Apache-2.0",
+    "source": "https://github.com/drewhamilton/Poko",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "dev.drewhamilton.poko:poko-annotations-jvm"
+    ],
+    "evidence": "Resolved runtime POM license; artifact notices are collected during each build."
+  },
+  {
+    "id": "jsr305",
+    "name": "JSR-305 annotations",
+    "license": "Apache-2.0",
+    "source": "https://github.com/findbugsproject/findbugs",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.code.findbugs:jsr305"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "gson",
+    "name": "Gson",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/gson",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.code.gson:gson"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "errorprone",
+    "name": "Error Prone annotations",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/error-prone",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.errorprone:error_prone_annotations"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "guava",
+    "name": "Guava / failureaccess / listenablefuture",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/guava/tree/v27.1",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.guava:failureaccess",
+      "com.google.guava:guava",
+      "com.google.guava:listenablefuture"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "j2objc",
+    "name": "J2ObjC annotations",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/j2objc/tree/1.1",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.google.j2objc:j2objc-annotations"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "sheets",
+    "name": "Sheets Compose Dialogs",
+    "license": "Apache-2.0",
+    "source": "https://github.com/maxkeppeler/sheets-compose-dialogs",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.maxkeppeler.sheets-compose-dialogs:core",
+      "com.maxkeppeler.sheets-compose-dialogs:input",
+      "com.maxkeppeler.sheets-compose-dialogs:list"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "moshi",
+    "name": "Moshi",
+    "license": "Apache-2.0",
+    "source": "https://github.com/square/moshi/tree/moshi-parent-1.15.1",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.squareup.moshi:moshi"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "okhttp",
+    "name": "OkHttp",
+    "license": "Apache-2.0",
+    "source": "https://lysine.dev/okhttp/",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.squareup.okhttp3:logging-interceptor",
+      "com.squareup.okhttp3:okhttp-android",
+      "com.squareup.okhttp3:okhttp-dnsoverhttps"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "okio",
+    "name": "Okio",
+    "license": "Apache-2.0",
+    "source": "https://github.com/lysine-dev/okio/",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.squareup.okio:okio-jvm"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "retrofit",
+    "name": "Retrofit",
+    "license": "Apache-2.0",
+    "source": "https://github.com/square/retrofit/tree/2.11.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.squareup.retrofit2:converter-kotlinx-serialization",
+      "com.squareup.retrofit2:converter-moshi",
+      "com.squareup.retrofit2:retrofit"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "commons-codec",
+    "name": "Apache Commons Codec",
+    "license": "Apache-2.0",
+    "source": "https://commons.apache.org/proper/commons-codec/",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "commons-codec:commons-codec"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "commons-io",
+    "name": "Apache Commons IO",
+    "license": "Apache-2.0",
+    "source": "https://commons.apache.org/proper/commons-io/",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "commons-io:commons-io"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "commons-compress",
+    "name": "Apache Commons Compress",
+    "license": "Apache-2.0",
+    "source": "https://commons.apache.org/proper/commons-compress/",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.apache.commons:commons-compress"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "commons-lang",
+    "name": "Apache Commons Lang",
+    "license": "Apache-2.0",
+    "source": "https://commons.apache.org/proper/commons-lang/",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.apache.commons:commons-lang3"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "coil",
+    "name": "Coil",
+    "license": "Apache-2.0",
+    "source": "https://github.com/coil-kt/coil/tree/2.7.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "io.coil-kt:coil-base",
+      "io.coil-kt:coil-compose-base",
+      "io.coil-kt:coil-compose",
+      "io.coil-kt:coil"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "destinations",
+    "name": "Compose Destinations",
+    "license": "Apache-2.0",
+    "source": "https://github.com/raamcosta/compose-destinations/tree/2.3.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "io.github.raamcosta.compose-destinations:core"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "markwon",
+    "name": "Markwon",
+    "license": "Apache-2.0",
+    "source": "https://github.com/noties/Markwon/tree/v4.6.2",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "io.noties.markwon:core"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "appiconloader",
+    "name": "AppIconLoader",
+    "license": "Apache-2.0",
+    "source": "https://github.com/zhanghai/AppIconLoader",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "me.zhanghai.android.appiconloader:appiconloader-coil",
+      "me.zhanghai.android.appiconloader:appiconloader-iconloaderlib",
+      "me.zhanghai.android.appiconloader:appiconloader"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin standard library / Parcelize runtime",
+    "license": "Apache-2.0",
+    "source": "https://github.com/JetBrains/kotlin",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jetbrains.kotlin:kotlin-parcelize-runtime",
+      "org.jetbrains.kotlin:kotlin-stdlib-jdk7",
+      "org.jetbrains.kotlin:kotlin-stdlib-jdk8",
+      "org.jetbrains.kotlin:kotlin-stdlib"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "coroutines",
+    "name": "kotlinx.coroutines",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Kotlin/kotlinx.coroutines",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+      "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "datetime",
+    "name": "kotlinx-datetime",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Kotlin/kotlinx-datetime/tree/v0.6.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jetbrains.kotlinx:kotlinx-datetime-jvm"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "html",
+    "name": "kotlinx.html",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Kotlin/kotlinx.html/tree/0.9.1",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jetbrains.kotlinx:kotlinx-html-jvm"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "serialization",
+    "name": "kotlinx.serialization",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Kotlin/kotlinx.serialization/tree/v1.12.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm",
+      "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm",
+      "org.jetbrains.kotlinx:kotlinx-serialization-protobuf-jvm"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "jetbrains-annotations",
+    "name": "JetBrains Java annotations",
+    "license": "Apache-2.0",
+    "source": "https://github.com/JetBrains/java-annotations/tree/23.0.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jetbrains:annotations"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "jspecify",
+    "name": "JSpecify",
+    "license": "Apache-2.0",
+    "source": "https://github.com/jspecify/jspecify/tree/1.0.0",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.jspecify:jspecify"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "hiddenapibypass",
+    "name": "AndroidHiddenApiBypass",
+    "license": "Apache-2.0",
+    "source": "https://github.com/LSPosed/AndroidHiddenApiBypass",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.lsposed.hiddenapibypass:hiddenapibypass"
+    ],
+    "evidence": "Resolved runtime POM license (including Maven parent POMs); artifact LICENSE/NOTICE files are collected during every build."
+  },
+  {
+    "id": "mmrl",
+    "name": "MMRL (ext, compat, platform, UI)",
+    "license": "GPL-3.0",
+    "source": "https://github.com/MMRLApp/MMRL/tree/v34242",
+    "texts": [
+      "GPL-3.0.txt",
+      "YukiSU-modifications.txt"
+    ],
+    "artifacts": [
+      "com.github.MMRLApp.MMRL:compat",
+      "com.github.MMRLApp.MMRL:ext",
+      "com.github.MMRLApp.MMRL:platform",
+      "com.github.MMRLApp.MMRL:ui"
+    ],
+    "evidence": "v34242 / b442a264b272ad8bf472f1ad487c51f3b672822f: LICENSE; platform/src/main/jni/CMakeLists.txt."
+  },
+  {
+    "id": "webuix",
+    "name": "WebUI X Portable",
+    "license": "GPL-3.0",
+    "source": "https://github.com/MMRLApp/WebUI-X-Portable/tree/v438",
+    "texts": [
+      "GPL-3.0.txt",
+      "YukiSU-modifications.txt"
+    ],
+    "artifacts": [
+      "com.github.MMRLApp.WebUI-X-Portable:hwui",
+      "com.github.MMRLApp.WebUI-X-Portable:webui"
+    ],
+    "evidence": "v438 / 1cd1e76d9438225cc76abf2b2b42f2cc35eb7490: LICENSE; webui assets inspected separately. YukiSU modifies WebColors bytecode for direct field access; MMRL ConfigFile is also patched."
+  },
+  {
+    "id": "jna",
+    "name": "Java Native Access (JNA)",
+    "license": "Apache-2.0 OR LGPL-2.1-or-later",
+    "source": "https://github.com/java-native-access/jna/tree/5.17.0",
+    "texts": [
+      "jna.txt",
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "com.github.MMRLApp.WebUI-X-Portable:jna"
+    ],
+    "version": "5.17.0 (WebUI X 438)",
+    "evidence": "libs/jna.jar META-INF/MANIFEST.MF Implementation-Version; JNA 5.17.0 LICENSE. Apache-2.0 option used; libffi listed separately."
+  },
+  {
+    "id": "libffi",
+    "name": "libffi (JNA native runtime)",
+    "license": "MIT",
+    "source": "https://github.com/java-native-access/jna/tree/5.17.0/native/libffi",
+    "texts": [
+      "libffi.txt"
+    ],
+    "version": "Bundled with JNA 5.17.0",
+    "evidence": "JNA 5.17.0 native/libffi/LICENSE; WebUI X jna AAR jni/arm64-v8a/libjnidispatch.so."
+  },
+  {
+    "id": "rikkax",
+    "name": "RikkaX ParcelableList",
+    "license": "MIT",
+    "source": "https://github.com/RikkaApps/RikkaX",
+    "texts": [
+      "rikkax.txt"
+    ],
+    "artifacts": [
+      "dev.rikka.rikkax.parcelablelist:parcelablelist"
+    ],
+    "evidence": "Runtime POM links to RikkaX/LICENSE; copyright retained in snapshot."
+  },
+  {
+    "id": "dexlib2",
+    "name": "dexlib2",
+    "license": "BSD-3-Clause AND Apache-2.0",
+    "source": "https://github.com/JesusFreke/smali/tree/v2.5.2",
+    "texts": [
+      "dexlib2.txt",
+      "Apache-2.0.txt"
+    ],
+    "artifacts": [
+      "org.smali:dexlib2"
+    ],
+    "evidence": "smali v2.5.2 NOTICE (Ben Gruver, Google and AOSP notices)."
+  },
+  {
+    "id": "xz-java",
+    "name": "XZ for Java",
+    "license": "0BSD",
+    "source": "https://tukaani.org/xz/java.html",
+    "texts": [
+      "xz-java.txt"
+    ],
+    "artifacts": [
+      "org.tukaani:xz"
+    ],
+    "evidence": "v1.12 COPYING and runtime POM; this version is 0BSD, not the older public-domain declaration."
+  },
+  {
+    "id": "checker",
+    "name": "Checker Framework compatibility annotations",
+    "license": "MIT",
+    "source": "https://github.com/typetools/checker-framework/tree/checker-framework-2.5.2",
+    "texts": [
+      "checker.txt"
+    ],
+    "artifacts": [
+      "org.checkerframework:checker-compat-qual"
+    ],
+    "evidence": "2.5.2 LICENSE.txt explicitly licenses the packaged annotations under MIT; full upstream notice retained."
+  },
+  {
+    "id": "animal-sniffer",
+    "name": "Animal Sniffer annotations",
+    "license": "MIT",
+    "source": "https://github.com/mojohaus/animal-sniffer/tree/animal-sniffer-parent-1.17",
+    "texts": [
+      "animal-sniffer.txt"
+    ],
+    "artifacts": [
+      "org.codehaus.mojo:animal-sniffer-annotations"
+    ],
+    "evidence": "1.17 IgnoreJRERequirement.java copyright/license header."
+  },
+  {
+    "id": "commonmark",
+    "name": "CommonMark Java",
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/commonmark/commonmark-java",
+    "texts": [
+      "commonmark.txt"
+    ],
+    "artifacts": [
+      "com.atlassian.commonmark:commonmark"
+    ],
+    "evidence": "License text extracted from the resolved artifact META-INF/LICENSE.txt."
+  },
+  {
+    "id": "bouncycastle",
+    "name": "Bouncy Castle",
+    "license": "MIT",
+    "source": "https://www.bouncycastle.org/",
+    "texts": [
+      "bouncycastle.txt"
+    ],
+    "artifacts": [
+      "org.bouncycastle:bcpg-jdk18on",
+      "org.bouncycastle:bcprov-jdk18on",
+      "org.bouncycastle:bcutil-jdk18on"
+    ],
+    "evidence": "License text extracted from the resolved artifact META-INF/LICENSE.md."
+  },
+  {
+    "id": "llvm-prefab",
+    "name": "LSPosed libc++ prefab",
+    "license": "Apache-2.0 WITH LLVM-exception AND MIT AND NCSA",
+    "source": "https://github.com/LSPosed/prefab-libcxx",
+    "texts": [
+      "llvm.txt"
+    ],
+    "artifacts": [
+      "org.lsposed.libcxx:libcxx"
+    ],
+    "evidence": "Runtime POM; LLVM libcxx LICENSE.TXT includes the LLVM exception and legacy MIT/NCSA notices."
+  },
+  {
+    "id": "llvm-runtime",
+    "name": "LLVM libc++, libc++abi and compiler runtime",
+    "license": "Apache-2.0 WITH LLVM-exception AND MIT AND NCSA",
+    "source": "https://android.googlesource.com/toolchain/llvm-project/",
+    "texts": [
+      "llvm.txt"
+    ],
+    "version": "Android NDK 30.0.16248370",
+    "evidence": "Manager JNI links NDK libc++_static.a and libc++abi.a; userspace also links NDK C++ and compiler runtimes. LLVM exception and legacy MIT/NCSA notices are retained. Static bionic/libm is separately listed under android-ndk-runtime."
+  },
+  {
+    "id": "magiskboot",
+    "name": "MagiskbootAlone / Magisk",
+    "license": "GPL-3.0-or-later",
+    "source": "https://github.com/Rouyashiki/MagiskbootAlone/tree/{revision}",
+    "texts": [
+      "magiskboot.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/MagiskbootAlone/LICENSE; compiled into ksud through ksud_thirdparty_objs by userspace/ksud/CMakeLists.txt.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/MagiskbootAlone/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/MagiskbootAlone"
+  },
+  {
+    "id": "resetprop",
+    "name": "resetpropAlone / Magisk",
+    "license": "GPL-3.0-or-later AND Apache-2.0",
+    "source": "https://github.com/Rouyashiki/resetpropAlone/tree/{revision}",
+    "texts": [
+      "resetprop.txt",
+      "Apache-2.0.txt",
+      "resetprop-NOTICE.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/resetpropAlone/LICENSE; compiled into ksud through ksud_thirdparty_objs by userspace/ksud/CMakeLists.txt.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/resetpropAlone/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/resetpropAlone"
+  },
+  {
+    "id": "bootctl",
+    "name": "bootctlAlone / AOSP bootctl",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/bootctlAlone/tree/{revision}",
+    "texts": [
+      "bootctl.txt",
+      "Apache-2.0.txt",
+      "bootctl-NOTICE.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/bootctlAlone/LICENSE; compiled into ksud through ksud_thirdparty_objs by userspace/ksud/CMakeLists.txt.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/bootctlAlone/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/bootctlAlone"
+  },
+  {
+    "id": "avbctl",
+    "name": "avbctlAlone / AOSP avbctl",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://github.com/Rouyashiki/avbctlAlone/tree/{revision}",
+    "texts": [
+      "avbctl.txt",
+      "avbctl-AOSP-MIT.txt",
+      "avbctl-NOTICE.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/avbctlAlone/LICENSE, LICENSES/AOSP-MIT.txt, NOTICE and UPSTREAM.md; five implementation sources compiled into ksud through ksud_thirdparty_objs by userspace/ksud/CMakeLists.txt. AOSP command port and AVB definitions are MIT; standalone extensions and fstab discovery are Apache-2.0.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/avbctlAlone/LICENSE",
+      "userspace/ksud/third_party/avbctlAlone/NOTICE",
+      "userspace/ksud/third_party/avbctlAlone/LICENSES/AOSP-MIT.txt"
+    ],
+    "versionFrom": "userspace/ksud/third_party/avbctlAlone"
+  },
+  {
+    "id": "mkbootfs",
+    "name": "mkbootfsAlone / AOSP mkbootfs",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/mkbootfsAlone/tree/{revision}",
+    "texts": [
+      "mkbootfs.txt",
+      "Apache-2.0.txt",
+      "mkbootfs-NOTICE.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/mkbootfsAlone/LICENSE; compiled into ksud through ksud_thirdparty_objs by userspace/ksud/CMakeLists.txt.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/mkbootfsAlone/LICENSE",
+      "userspace/ksud/third_party/mkbootfsAlone/NOTICE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/mkbootfsAlone"
+  },
+  {
+    "id": "toybox",
+    "name": "Toybox readelf",
+    "license": "0BSD",
+    "source": "https://github.com/Rouyashiki/readelf_toyboxAlone/tree/{revision}",
+    "texts": [
+      "toybox.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/readelf_toyboxAlone/LICENSE; compiled into ksud through readelf-toybox static libraries by userspace/ksud/CMakeLists.txt.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/readelf_toyboxAlone/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/readelf_toyboxAlone"
+  },
+  {
+    "id": "busybox",
+    "name": "BusyBox (ndk-busybox)",
+    "license": "GPL-2.0-only",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/{revision}",
+    "texts": [
+      "busybox.txt",
+      "BusyBox-NOTICES.txt"
+    ],
+    "evidence": "Built independently by userspace/busybox, packaged as the Manager's libbusybox.so and installed by the Manager for module scripts; neither linked into nor embedded in ksud. Nested dietlibc/libres, glibc helpers, volume_id and TLS source imports have separate entries; complete source-file notices remain in BusyBox-NOTICES.txt.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/ndk-busybox/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/ndk-busybox"
+  },
+  {
+    "id": "yukiconnector",
+    "name": "YukiConnector",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/YukiConnector/tree/{revision}",
+    "versionFrom": "userspace/zygisk/third_party/yukiconnector",
+    "texts": [
+      "YukiConnector-NOTICE.txt"
+    ],
+    "evidence": "Pinned YukiConnector submodule, statically linked into libzygisk and libyukizncore under the zero-TLS stealth host-embedding configuration to unify YukiLinker, YukiPLT and YukiIhook lifecycle and image-provider bridges.",
+    "sourceTexts": [
+      "userspace/zygisk/third_party/yukiconnector/LICENSE"
+    ]
+  },
+  {
+    "id": "yukiplt",
+    "name": "YukiPLT",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/YukiPLT/tree/{revision}",
+    "versionFrom": "userspace/zygisk/third_party/yukiconnector/third_party/yukiplt",
+    "texts": [
+      "YukiPLT-NOTICE.txt"
+    ],
+    "evidence": "Pinned nested YukiPLT submodule under YukiConnector, statically linked into libzygisk and libyukizncore with private ownership and runtime state. Provides the non-null JUMP_SLOT batch API used by the cores.",
+    "sourceTexts": [
+      "userspace/zygisk/third_party/yukiconnector/third_party/yukiplt/LICENSE"
+    ]
+  },
+  {
+    "id": "yukiihook",
+    "name": "YukiIhook",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Rouyashiki/YukiIhook/tree/{revision}",
+    "versionFrom": "userspace/zygisk/third_party/yukiconnector/third_party/yukiihook",
+    "texts": [
+      "YukiIhook-NOTICE.txt"
+    ],
+    "evidence": "Pinned nested YukiIhook submodule under YukiConnector, statically linked into libzygisk and libyukizncore under the LITE stealth host-embedding profile for JNI method and native ZN inline hooking, plus read-only ELF symbol resolution and .gnu_debugdata XZ decompression in libyukizncore.",
+    "sourceTexts": [
+      "userspace/zygisk/third_party/yukiconnector/third_party/yukiihook/LICENSE"
+    ]
+  },
+  {
+    "id": "yukilinker",
+    "name": "YukiLinker",
+    "license": "Apache-2.0 AND BSD-2-Clause",
+    "source": "https://github.com/Rouyashiki/YukiLinker/tree/{revision}",
+    "versionFrom": "userspace/zygisk/third_party/yukiconnector/third_party/yukilinker",
+    "texts": [
+      "YukiLinker-NOTICE.txt"
+    ],
+    "evidence": "Pinned nested YukiLinker runtime under YukiConnector, statically linked into each Zygisk and native ZN Core. The SDK bootstrap is packaged independently as libyloader32.so and libyloader64.so. The ARM64 TLSDESC assembly retains the Android Open Source Project BSD-2-Clause notice.",
+    "sourceTexts": [
+      "userspace/zygisk/third_party/yukiconnector/third_party/yukilinker/LICENSE"
+    ]
+  },
+  {
+    "id": "lua",
+    "name": "Lua",
+    "license": "MIT",
+    "source": "https://github.com/Rouyashiki/lua/tree/{revision}",
+    "texts": [],
+    "evidence": "userspace/ksud/third_party/lua/lua.h supplies the current copyright/license; the submodule revision is recorded in the generated open_source/inputs.json. The C ABI header adaptation is applied only in the build directory.",
+    "versionFrom": "userspace/ksud/third_party/lua",
+    "mitLicenseFrom": "userspace/ksud/third_party/lua/lua.h"
+  },
+  {
+    "id": "mbedtls",
+    "name": "Mbed TLS",
+    "license": "Apache-2.0 OR GPL-2.0-or-later",
+    "source": "https://github.com/Rouyashiki/mbedtls/tree/{revision}",
+    "texts": [
+      "mbedtls.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/mbedtls/LICENSE; userspace/ksud/cmake/MbedTLS.cmake and ksud_mbedtls_config.h compile only the minimal legacy crypto and X.509 certificate subset from the Rouyashiki Mbed TLS fork (with revision recorded in open_source/inputs.json), omitting the TLS stack, nested framework, Everest and p256-m.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/mbedtls/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/mbedtls"
+  },
+  {
+    "id": "lz4",
+    "name": "LZ4",
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/Rouyashiki/lz4/tree/{revision}",
+    "texts": [
+      "lz4.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/MagiskbootAlone/external/lz4/lib/LICENSE; KSUD MAGISKBOOT_SOURCES uses the LZ4 revision pinned by the MagiskbootAlone submodule.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/MagiskbootAlone/external/lz4/lib/LICENSE"
+    ],
+    "versionFrom": "userspace/ksud/third_party/MagiskbootAlone/external/lz4"
+  },
+  {
+    "id": "xxhash",
+    "name": "xxHash",
+    "license": "BSD-2-Clause",
+    "source": "https://github.com/Rouyashiki/lz4/blob/{revision}/lib/xxhash.c",
+    "texts": [
+      "xxhash.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/MagiskbootAlone/external/lz4/lib/xxhash.c copyright/license; bundled with the LZ4 revision pinned by MagiskbootAlone.",
+    "versionFrom": "userspace/ksud/third_party/MagiskbootAlone/external/lz4"
+  },
+  {
+    "id": "bzip2",
+    "name": "bzip2 (BusyBox)",
+    "license": "bzip2-1.0.4",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/archival/libarchive/bz",
+    "texts": [
+      "bzip2.txt"
+    ],
+    "version": "1.0.4 (BusyBox adaptation)",
+    "evidence": "BusyBox archival/libarchive/bz/LICENSE; busybox_sources.cmake."
+  },
+  {
+    "id": "xz-embedded",
+    "name": "XZ Embedded (BusyBox)",
+    "license": "Public domain",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/archival/libarchive/unxz",
+    "texts": [
+      "xz-embedded.txt"
+    ],
+    "version": "BusyBox df3cd7f218eb",
+    "evidence": "Public-domain decoder sources used by standalone BusyBox; ksud resource decoding uses liblzma."
+  },
+  {
+    "id": "selinux",
+    "name": "libselinux (BusyBox)",
+    "license": "Public domain",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/android/libselinux",
+    "texts": [
+      "libselinux.txt"
+    ],
+    "version": "BusyBox df3cd7f218eb",
+    "evidence": "ndk-busybox/CMakeLists.txt builds busybox_selinux for the standalone BusyBox executable."
+  },
+  {
+    "id": "aosp",
+    "name": "Android Open Source Project (imported code)",
+    "license": "Apache-2.0 AND BSD-2-Clause",
+    "source": "https://android.googlesource.com/platform/",
+    "texts": [
+      "Apache-2.0.txt",
+      "AOSP-NOTICE.txt"
+    ],
+    "version": "YukiSU source imports",
+    "evidence": "Retained original AOSP source headers; Bionic TLS descriptor assembly is BSD-2-Clause."
+  },
+  {
+    "id": "yukisu",
+    "name": "YukiSU / KernelSU (Manager and userspace)",
+    "license": "GPL-3.0-or-later",
+    "source": "https://github.com/Anatdx/YukiSU",
+    "texts": [
+      "GPL-3.0.txt"
+    ],
+    "version": "Bundled with this app",
+    "evidence": "docs/README.md License section, root LICENSE; includes ksud, ksuinit, integrated Kagami and YukiZygisk. Upstream: https://github.com/tiann/KernelSU"
+  },
+  {
+    "id": "kernel",
+    "name": "YukiSU / KernelSU / Kasumi kernel",
+    "license": "GPL-2.0-only",
+    "source": "https://github.com/Anatdx/YukiSU/tree/main/kernel",
+    "texts": [
+      "GPL-2.0.txt"
+    ],
+    "version": "Bundled kernel modules",
+    "evidence": "docs/README.md License section, kernel/LICENSE; kernel/kasumi is integrated source."
+  },
+  {
+    "id": "kernelpatch",
+    "name": "KernelPatch (ARM64 patching code)",
+    "license": "GPL-2.0-only",
+    "source": "https://github.com/bmax121/KernelPatch",
+    "texts": [
+      "GPL-2.0.txt",
+      "KernelPatch-NOTICE.txt"
+    ],
+    "version": "YukiSU source import",
+    "evidence": "kernel/hook/arm64/patch_memory.c retains bmax121 copyright and GPL-2.0-only SPDX identifier."
+  },
+  {
+    "id": "web-unenv",
+    "name": "unenv (WebUI JavaScript)",
+    "license": "MIT",
+    "source": "https://github.com/unjs/unenv",
+    "texts": [
+      "unenv.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/node/buffer.mjs and process.mjs; recognizable unenv shims, Buffer, base64-js and IEEE754 codec. Upstream license snapshot; original bundle does not identify individual package versions."
+  },
+  {
+    "id": "web-buffer",
+    "name": "buffer (WebUI JavaScript)",
+    "license": "MIT",
+    "source": "https://github.com/feross/buffer",
+    "texts": [
+      "buffer.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/node/buffer.mjs and process.mjs; recognizable unenv shims, Buffer, base64-js and IEEE754 codec. Upstream license snapshot; original bundle does not identify individual package versions."
+  },
+  {
+    "id": "web-base64-js",
+    "name": "base64-js (WebUI JavaScript)",
+    "license": "MIT",
+    "source": "https://github.com/beatgammit/base64-js",
+    "texts": [
+      "base64-js.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/node/buffer.mjs and process.mjs; recognizable unenv shims, Buffer, base64-js and IEEE754 codec. Upstream license snapshot; original bundle does not identify individual package versions."
+  },
+  {
+    "id": "web-ieee754",
+    "name": "ieee754 (WebUI JavaScript)",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/feross/ieee754",
+    "texts": [
+      "ieee754.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/node/buffer.mjs and process.mjs; recognizable unenv shims, Buffer, base64-js and IEEE754 codec. Upstream license snapshot; original bundle does not identify individual package versions."
+  },
+  {
+    "id": "debug-eruda",
+    "name": "Eruda (WebUI debug console)",
+    "license": "MIT",
+    "source": "https://github.com/liriliri/eruda",
+    "texts": [
+      "eruda.txt"
+    ],
+    "version": "3.4.1",
+    "evidence": "WebUI X v438 assets/eruda/eruda.mjs and eruda-editor.js; excluded from YukiSU release packaging. Eruda package metadata, editor CodeMirror.version and beautifier source signatures.",
+    "buildType": "debug"
+  },
+  {
+    "id": "debug-licia",
+    "name": "Licia (WebUI debug console)",
+    "license": "MIT",
+    "source": "https://github.com/liriliri/licia",
+    "texts": [
+      "licia.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/eruda/eruda.mjs and eruda-editor.js; excluded from YukiSU release packaging. Eruda package metadata, editor CodeMirror.version and beautifier source signatures.",
+    "buildType": "debug"
+  },
+  {
+    "id": "debug-luna",
+    "name": "Luna (WebUI debug console)",
+    "license": "MIT",
+    "source": "https://github.com/liriliri/luna",
+    "texts": [
+      "luna.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/eruda/eruda.mjs and eruda-editor.js; excluded from YukiSU release packaging. Eruda package metadata, editor CodeMirror.version and beautifier source signatures.",
+    "buildType": "debug"
+  },
+  {
+    "id": "debug-codemirror",
+    "name": "CodeMirror (WebUI debug console)",
+    "license": "MIT",
+    "source": "https://github.com/codemirror/codemirror5",
+    "texts": [
+      "codemirror.txt"
+    ],
+    "version": "5.65.19",
+    "evidence": "WebUI X v438 assets/eruda/eruda.mjs and eruda-editor.js; excluded from YukiSU release packaging. Eruda package metadata, editor CodeMirror.version and beautifier source signatures.",
+    "buildType": "debug"
+  },
+  {
+    "id": "debug-js-beautify",
+    "name": "JS Beautifier (WebUI debug console)",
+    "license": "MIT",
+    "source": "https://github.com/beautifier/js-beautify",
+    "texts": [
+      "js-beautify.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "WebUI X v438 assets/eruda/eruda.mjs and eruda-editor.js; excluded from YukiSU release packaging. Eruda package metadata, editor CodeMirror.version and beautifier source signatures.",
+    "buildType": "debug"
+  },
+  {
+    "id": "tabler",
+    "name": "Tabler Icons",
+    "license": "MIT",
+    "source": "https://github.com/tabler/tabler-icons",
+    "texts": [
+      "tabler.txt"
+    ],
+    "version": "MMRL / WebUI X resources",
+    "evidence": "MMRL v34242 README Credits; MMRL ui and WebUI X vector drawables."
+  },
+  {
+    "id": "debug-chobitsu",
+    "name": "Chobitsu (WebUI debug console)",
+    "license": "MIT",
+    "source": "https://github.com/liriliri/chobitsu",
+    "texts": [
+      "chobitsu.txt"
+    ],
+    "version": "Eruda 3.4.1 bundle",
+    "evidence": "Eruda 3.4.1 package.json; chobitsu implementation in WebUI X eruda.mjs.",
+    "buildType": "debug"
+  },
+  {
+    "id": "debug-css-loader",
+    "name": "css-loader runtime (WebUI debug editor)",
+    "license": "MIT",
+    "source": "https://github.com/webpack-contrib/css-loader/tree/v3.4.2",
+    "texts": [
+      "css-loader.txt"
+    ],
+    "version": "WebUI X 438 bundle",
+    "evidence": "eruda-editor.js module 314: css-loader runtime exports and source-map handling.",
+    "buildType": "debug"
+  },
+  {
+    "id": "liblzma",
+    "name": "liblzma (XZ Utils)",
+    "license": "0BSD",
+    "source": "https://github.com/Rouyashiki/xz/tree/{revision}",
+    "texts": [
+      "liblzma.txt"
+    ],
+    "evidence": "userspace/ksud/third_party/xz/CMakeLists.txt, COPYING and COPYING.0BSD; userspace/ksud/cmake/ArchiveLibraries.cmake builds liblzma. The submodule revision is recorded in the generated open_source/inputs.json.",
+    "sourceTexts": [
+      "userspace/ksud/third_party/xz/COPYING",
+      "userspace/ksud/third_party/xz/COPYING.0BSD"
+    ],
+    "versionFrom": "userspace/ksud/third_party/xz"
+  },
+  {
+    "id": "public-suffix-list",
+    "name": "Public Suffix List (OkHttp)",
+    "license": "MPL-2.0",
+    "version": "OkHttp 5.5.0 bundle",
+    "source": "https://github.com/lysine-dev/okhttp/blob/a94bdf152084d11acecd44dcd09ffef203f4f0aa/okhttp/src/jvmTest/resources/okhttp3/internal/publicsuffix/public_suffix_list.dat",
+    "texts": [
+      "MPL-2.0.txt",
+      "public-suffix-NOTICE.txt"
+    ],
+    "evidence": "com.squareup.okhttp3:okhttp-android:5.5.0 assets/PublicSuffixDatabase.list; SHA-256 c75ab827afd7ffff59a51b14729c25dbfc3b45237eb40ccf02bec7b7d44304a4. The 9764 normal rules and 8 exceptions generated from the linked source reproduce both binary blocks exactly. The AAR contains no separate PSL license notice."
+  },
+  {
+    "id": "flatbuffers",
+    "name": "FlatBuffers (AndroidX Emoji2)",
+    "license": "Apache-2.0",
+    "version": "1.12.0 (Emoji2 1.4.0)",
+    "source": "https://github.com/google/flatbuffers/tree/v1.12.0",
+    "texts": [
+      "Apache-2.0.txt",
+      "flatbuffers-NOTICE.txt"
+    ],
+    "evidence": "androidx.emoji2:emoji2:1.4.0 embeds libs/repackaged.jar with androidx.emoji2.text.flatbuffer classes; Constants and MetadataList identify FLATBUFFERS_1_12_0. Notices were checked against com.google.flatbuffers:flatbuffers-java:1.12.0 sources, rather than assuming the shaded JAR is wholly AndroidX code."
+  },
+  {
+    "id": "android-ndk-runtime",
+    "name": "Android NDK runtime (bionic / libm)",
+    "license": "Multiple licenses (see NDK notices)",
+    "version": "Android NDK 30.0.16248370",
+    "source": "https://android.googlesource.com/platform/bionic/",
+    "texts": [
+      "Android-NDK-NOTICE.txt"
+    ],
+    "evidence": "yukisu_busybox and ksuinit use -static and have no ELF DT_NEEDED entries. They embed NDK libc/libm code. The complete NOTICE shipped with NDK 30.0.16248370 is retained conservatively; it also covers NDK components not necessarily linked into these executables. Dynamic OS libraries used by ksud are a separate case."
+  },
+  {
+    "id": "libres",
+    "name": "libres / dietlibc resolver (BusyBox)",
+    "license": "GPL-2.0-only",
+    "version": "libres-0.32-1 (BusyBox adaptation)",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/libres",
+    "texts": [
+      "GPL-2.0.txt",
+      "libres-NOTICE.txt"
+    ],
+    "evidence": "ndk-busybox/libres/README identifies the dietlibc-derived resolver and Dan Drown's libres-0.32-1 adaptation; busybox_sources.cmake compiles its twelve C files. Distributed as part of the GPL-2.0-only BusyBox executable; no libres objects are linked into ksud."
+  },
+  {
+    "id": "glibc-busybox",
+    "name": "GNU C Library helpers (BusyBox)",
+    "license": "LGPL-2.1-or-later",
+    "version": "BusyBox df3cd7f218eb",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/libbb/mntent_r.c",
+    "texts": [
+      "LGPL-2.1.txt",
+      "glibc-BusyBox-NOTICE.txt"
+    ],
+    "evidence": "Compiled glibc-derived mntent_r.c, semctl.c, ether_aton_r.c and ether_ntoa_r.c retain LGPL-2.1-or-later grants. These are source copies in BusyBox, not the Android platform's C library. The overall BusyBox distribution remains GPL-2.0-only. Compiler inputs also include the glibc-derived scsi/scsi.h, scsi/sg.h and sys/kd.h; their notices are retained."
+  },
+  {
+    "id": "volume-id",
+    "name": "volume_id filesystem probes (BusyBox)",
+    "license": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+    "version": "BusyBox df3cd7f218eb",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/util-linux/volume_id",
+    "texts": [
+      "LGPL-2.1.txt",
+      "volume-id-NOTICE.txt"
+    ],
+    "evidence": "Compiled util-linux/volume_id sources retain Kay Sievers and other original notices; volume_id.c specifies LGPL-2.1-or-later. CONFIG_VOLUMEID is enabled. Per-file GPL/BSD/public-domain grants are retained in the notice snapshot; the overall BusyBox distribution remains GPL-2.0-only."
+  },
+  {
+    "id": "matrixssl-busybox",
+    "name": "MatrixSSL code (BusyBox TLS)",
+    "license": "GPL-2.0-only AND GPL-2.0-or-later",
+    "version": "3.7.2b-derived (BusyBox adaptation)",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/networking/tls_pstm.c",
+    "texts": [
+      "GPL-2.0.txt",
+      "MatrixSSL-NOTICE.txt"
+    ],
+    "evidence": "BusyBox tls_pstm*.c and tls_rsa.c identify MatrixSSL 3.7.2b-derived code. Original GPL-2.0-or-later notices and GPLv2 BusyBox modifications are retained; CONFIG_TLS is enabled."
+  },
+  {
+    "id": "wolfssl-busybox",
+    "name": "wolfSSL code (BusyBox TLS)",
+    "license": "GPL-2.0-only AND GPL-2.0-or-later",
+    "version": "3.15.3-derived (BusyBox adaptation)",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/networking/tls_fe.c",
+    "texts": [
+      "GPL-2.0.txt",
+      "wolfSSL-NOTICE.txt"
+    ],
+    "evidence": "BusyBox networking/tls_fe.c incorporates wolfssl-3.15.3/wolfcrypt/src/fe_low_mem.c under its retained GPL-2.0-or-later notice, with GPLv2 BusyBox changes; it also identifies Daniel Beer's public-domain contribution."
+  },
+  {
+    "id": "tiny-aes-busybox",
+    "name": "tiny-AES128-C code (BusyBox TLS)",
+    "license": "GPL-2.0-only AND Unlicense",
+    "version": "2014-12-08-derived (BusyBox adaptation)",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/networking/tls_aes.c",
+    "texts": [
+      "GPL-2.0.txt",
+      "tiny-AES-NOTICE.txt"
+    ],
+    "evidence": "BusyBox networking/tls_aes.c retains the original tiny-AES128-C public-domain/Unlicense text and explicitly places the expanded BusyBox implementation under GPLv2. Do not describe the modified file as entirely public domain."
+  },
+  {
+    "id": "lzo-busybox",
+    "name": "LZO / lzop (BusyBox)",
+    "license": "GPL-2.0-or-later",
+    "version": "LZO 2.03-derived (BusyBox adaptation)",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/archival/lzop.c",
+    "texts": [
+      "GPL-2.0.txt",
+      "lzo-busybox-NOTICE.txt"
+    ],
+    "evidence": "busybox_sources.cmake compiles lzop.c and the lzo1x sources; liblzo.h identifies the lzo-2.03 import. The compiler dependency log also includes lzo1x_c.c directly. CONFIG_LZOP and CONFIG_LZOP_COMPR_HIGH are enabled; the overall BusyBox binary is GPL-2.0-only."
+  },
+  {
+    "id": "lzma-sdk-busybox",
+    "name": "LZMA SDK decoder (BusyBox adaptation)",
+    "license": "GPL-2.0-or-later",
+    "version": "LZMA SDK 4.22-derived",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/archival/libarchive/decompress_unlzma.c",
+    "texts": [
+      "GPL-2.0.txt",
+      "lzma-sdk-busybox-NOTICE.txt"
+    ],
+    "evidence": "BusyBox decompress_unlzma.c identifies LzmaDecode.c from LZMA SDK 4.22 and explicitly licenses this adaptation GPLv2 or later. It is separate from the public-domain XZ Embedded decoder and the new 0BSD liblzma."
+  },
+  {
+    "id": "freesec-busybox",
+    "name": "FreeSec DES crypt (BusyBox)",
+    "license": "BSD-3-Clause",
+    "version": "BusyBox df3cd7f218eb",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/libbb/pw_encrypt_des.c",
+    "texts": [
+      "freesec-busybox-NOTICE.txt"
+    ],
+    "evidence": "BusyBox libbb/pw_encrypt.c directly includes pw_encrypt_des.c; compiler dependency records confirm its use. The file retains David Burren's FreeSec BSD-3-Clause notice and FreeBSD adaptation attribution."
+  },
+  {
+    "id": "md5-crypt-busybox",
+    "name": "RSA MD5 / FreeBSD MD5 crypt (BusyBox)",
+    "license": "RSA-MD AND Beerware",
+    "version": "BusyBox df3cd7f218eb",
+    "source": "https://github.com/Rouyashiki/ndk-busybox/tree/df3cd7f218eb63aa4bf58aaa45d3ae770928d298/libbb/pw_encrypt_md5.c",
+    "texts": [
+      "md5-crypt-busybox-NOTICE.txt"
+    ],
+    "evidence": "BusyBox libbb/pw_encrypt.c directly includes pw_encrypt_md5.c. This is derived from the RSA Data Security, Inc. MD5 Message-Digest Algorithm and FreeBSD md5_crypt; the original RSA attribution requirement and Poul-Henning Kamp's Beerware notice are reproduced in full."
+  },
+  {
+    "id": "material-symbols",
+    "name": "Google Material Symbols Rounded",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/material-design-icons/tree/master/symbols/android",
+    "texts": [
+      "Apache-2.0.txt"
+    ],
+    "evidence": "Official Material Symbols Rounded Android vectors in manager/app/src/main/res/drawable/ms_*.xml. The upstream repository licenses these assets under Apache-2.0."
+  },
+  {
+    "id": "linux-nolibc",
+    "name": "Linux nolibc",
+    "version": "6.18",
+    "license": "MIT",
+    "source": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/tools/include/nolibc?h=v6.18",
+    "texts": [
+      "nolibc-NOTICE.txt"
+    ],
+    "evidence": "Vendored unmodified in kernel/preinit/runner/nolibc and linked into the embedded preinit runner. Original per-file notices are retained."
+  }
+]

@@ -1,0 +1,95 @@
+#include <avbctl/avbctl.h>
+#include <cstring>
+#include <optional>
+#include "cli.hpp"
+#include "flash/flash_ak3.hpp"
+
+#if defined(MAGISKBOOT_ALONE_AVAILABLE) && MAGISKBOOT_ALONE_AVAILABLE
+extern int magiskboot_main(int argc, char** argv);
+#endif  // #if defined(MAGISKBOOT_ALONE_AVAILABLE)...
+#if defined(BOOTCTL_ALONE_AVAILABLE) && BOOTCTL_ALONE_AVAILABLE
+extern "C" int bootctl_main(int argc, char** argv);
+#endif  // #if defined(BOOTCTL_ALONE_AVAILABLE) &&...
+#if defined(RESETPROP_ALONE_AVAILABLE) && RESETPROP_ALONE_AVAILABLE
+extern "C" int resetprop_main(int argc, char** argv);
+#endif  // #if defined(RESETPROP_ALONE_AVAILABLE) ...
+#if defined(MKBOOTFS_ALONE_AVAILABLE) && MKBOOTFS_ALONE_AVAILABLE
+#include <mkbootfs/mkbootfs.h>
+#endif  // #if defined(MKBOOTFS_ALONE_AVAILABLE) ...
+#if defined(TOYBOX_READELF_AVAILABLE) && TOYBOX_READELF_AVAILABLE
+extern "C" int yukisu_toybox_main(int argc, char** argv);
+#endif  // #if defined(TOYBOX_READELF_AVAILABLE) &&...
+namespace {
+const char* path_basename(const char* path) {
+    const char* base = path;
+    for (; *path; ++path)
+        if (*path == '/')
+            base = path + 1;
+    return base;
+}
+}  // namespace
+
+int main(int argc, char** argv) {
+    // Dispatch by argv[0] basename (e.g. when invoked as /data/adb/ksu/bin/magiskboot ->
+    // magiskboot)
+    const char* base = (argc >= 1 && argv[0]) ? path_basename(argv[0]) : nullptr;
+    // When invoked as libksud.so (Manager loads .so path), argv[0] is the .so path; app passes tool
+    // name as argv[1]
+    const char* first_arg = (argc >= 2 && argv[1]) ? argv[1] : nullptr;
+
+    const bool dispatcher = base && (std::strcmp(base, "ksud") == 0 || std::strstr(base, ".so"));
+    auto dispatch = [base, first_arg, dispatcher, argc, argv](const char* name,
+                                                              auto main_fn) -> std::optional<int> {
+        if (base && std::strcmp(base, name) == 0) {
+            return main_fn(argc, argv);
+        }
+        if (dispatcher && first_arg && std::strcmp(first_arg, name) == 0) {
+            return main_fn(argc - 1, argv + 1);
+        }
+        return std::nullopt;
+    };
+
+    if (const auto result = dispatch("ak3-unzip", ksud::flash::ak3_unzip_main))
+        return *result;
+
+    if (const auto result = dispatch("avbctl", avbctl_main))
+        return *result;
+
+#if defined(MAGISKBOOT_ALONE_AVAILABLE) && MAGISKBOOT_ALONE_AVAILABLE
+    {
+        const auto r = dispatch("magiskboot", magiskboot_main);
+        if (r)
+            return *r;
+    }
+#endif  // #if defined(MAGISKBOOT_ALONE_AVAILABLE)...
+#if defined(BOOTCTL_ALONE_AVAILABLE) && BOOTCTL_ALONE_AVAILABLE
+    {
+        const auto r = dispatch("bootctl", bootctl_main);
+        if (r)
+            return *r;
+    }
+#endif  // #if defined(BOOTCTL_ALONE_AVAILABLE) &&...
+#if defined(RESETPROP_ALONE_AVAILABLE) && RESETPROP_ALONE_AVAILABLE
+    {
+        const auto r = dispatch("resetprop", resetprop_main);
+        if (r)
+            return *r;
+    }
+#endif  // #if defined(RESETPROP_ALONE_AVAILABLE) ...
+#if defined(MKBOOTFS_ALONE_AVAILABLE) && MKBOOTFS_ALONE_AVAILABLE
+    {
+        const auto r = dispatch("mkbootfs", mkbootfs_main);
+        if (r)
+            return *r;
+    }
+#endif  // #if defined(MKBOOTFS_ALONE_AVAILABLE) ...
+#if defined(TOYBOX_READELF_AVAILABLE) && TOYBOX_READELF_AVAILABLE
+    {
+        const auto r = dispatch("readelf", yukisu_toybox_main);
+        if (r)
+            return *r;
+    }
+#endif  // #if defined(TOYBOX_READELF_AVAILABLE) &&...
+
+    return ksud::cli_run(argc, argv);
+}
