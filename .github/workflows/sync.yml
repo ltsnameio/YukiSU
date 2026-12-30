@@ -133,6 +133,8 @@ jobs:
             exit 0
           fi
 
+          # 清理 actions/checkout 持久化的 Authorization，避免与 SYNC_TOKEN 重复发送导致 400
+          git config --unset-all "http.https://github.com/.extraheader" || true
           # 用 extraheader 传令牌，不要把令牌拼进 URL —— 失败时 git 会把 URL 打出来
           PUSH=(git push origin)
           if [ -n "${SYNC_TOKEN:-}" ]; then
