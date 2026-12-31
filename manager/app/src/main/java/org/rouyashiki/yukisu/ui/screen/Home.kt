@@ -20,7 +20,6 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.basicMarquee
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -73,13 +72,14 @@ import org.rouyashiki.yukisu.integrity.KsudIntegrityStatus
 import org.rouyashiki.yukisu.magica.MagicaHelper
 import org.rouyashiki.yukisu.superkey.SuperKeyHelper
 import org.rouyashiki.yukisu.ui.MainActivity
+import org.rouyashiki.yukisu.ui.component.BoundedAutoScrollText
 import org.rouyashiki.yukisu.ui.component.KsuIsValid
 import org.rouyashiki.yukisu.ui.component.rememberConfirmDialog
 import org.rouyashiki.yukisu.ui.component.rememberLoadingDialog
 import org.rouyashiki.yukisu.ui.component.YukiIcon
 import org.rouyashiki.yukisu.ui.component.YukiPullToRefreshBox
 import org.rouyashiki.yukisu.ui.component.YukiAlertDialog
-import org.rouyashiki.yukisu.ui.component.clickHapticFeedback
+import org.rouyashiki.yukisu.ui.component.YukiDropdownMenu
 import org.rouyashiki.yukisu.ui.theme.CardStyleProvider.getTopAppBarColors
 import org.rouyashiki.yukisu.ui.theme.CardConfig
 import org.rouyashiki.yukisu.ui.theme.CardConfig.cardElevation
@@ -463,46 +463,6 @@ private fun UpdateCard(newVersion: LatestVersionInfo) {
     }
 }
 
-private data class RebootMenuOption(
-    @param:StringRes val label: Int,
-    val reason: String = "",
-)
-
-@Composable
-private fun RebootDropdownItem(
-    option: RebootMenuOption,
-    index: Int,
-    count: Int,
-    onSelected: () -> Unit,
-    onReboot: (String) -> Unit,
-) {
-    val shape = MenuDefaults.itemShape(index, count).shape
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = ListItemDefaults.SegmentedGap / 2)
-            .defaultMinSize(minHeight = 48.dp)
-            .clip(shape)
-            .background(
-                MaterialTheme.colorScheme.surfaceContainer.copy(
-                    alpha = CardConfig.cardAlpha
-                )
-            )
-            .clickable {
-                onSelected()
-                onReboot(option.reason)
-            }
-            .padding(horizontal = 12.dp, vertical = 6.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(
-            text = stringResource(option.label),
-            style = MaterialTheme.typography.labelLarge,
-            fontWeight = FontWeight.Normal,
-        )
-    }
-}
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun TopBar(
@@ -562,47 +522,88 @@ private fun TopBar(
                 var showDropdown by remember { mutableStateOf(false) }
                 val softRebootBlocked = isSoftRebootBlockedByKasumi()
                 KsuIsValid {
-                    IconButton(onClick = {
-                        refreshSoftRebootStatus()
-                        showDropdown = true
-                    }) {
-                        YukiIcon(
-                            imageVector = Icons.Filled.PowerSettingsNew,
-                            contentDescription = stringResource(id = R.string.reboot)
-                        )
-
-                        val pm = LocalContext.current.getSystemService(
-                            Context.POWER_SERVICE
-                        ) as PowerManager?
-                        val rebootOptions = buildList {
-                            add(RebootMenuOption(R.string.reboot))
-                            if (!softRebootBlocked)
-                                add(RebootMenuOption(R.string.reboot_soft, "soft_reboot"))
-                            @Suppress("DEPRECATION")
-                            if (
-                                pm?.isRebootingUserspaceSupported == true
-                            ) {
-                                add(RebootMenuOption(R.string.reboot_userspace, "userspace"))
-                            }
-                            add(RebootMenuOption(R.string.reboot_recovery, "recovery"))
-                            add(RebootMenuOption(R.string.reboot_bootloader, "bootloader"))
-                            add(RebootMenuOption(R.string.reboot_fastbootd, "fastboot"))
-                            add(RebootMenuOption(R.string.reboot_download, "download"))
-                            add(RebootMenuOption(R.string.reboot_edl, "edl"))
+                    val pm = context.getSystemService(Context.POWER_SERVICE) as PowerManager?
+                    @Suppress("DEPRECATION")
+                    val userspaceRebootSupported = pm?.isRebootingUserspaceSupported == true
+                    Box {
+                        IconButton(onClick = {
+                            refreshSoftRebootStatus()
+                            showDropdown = true
+                        }) {
+                            YukiIcon(
+                                imageVector = Icons.Filled.PowerSettingsNew,
+                                contentDescription = stringResource(id = R.string.reboot)
+                            )
                         }
 
-                        DropdownMenu(
+                        YukiDropdownMenu(
                             expanded = showDropdown,
                             onDismissRequest = { showDropdown = false },
-                            modifier = Modifier.clickHapticFeedback(),
                         ) {
-                            rebootOptions.forEachIndexed { index, option ->
-                                RebootDropdownItem(
-                                    option = option,
-                                    index = index,
-                                    count = rebootOptions.size,
-                                    onSelected = { showDropdown = false },
-                                    onReboot = onReboot,
+                            group {
+                                item(
+                                    text = { Text(stringResource(R.string.reboot)) },
+                                    onClick = {
+                                        showDropdown = false
+                                        onReboot("")
+                                    },
+                                )
+                                if (!softRebootBlocked) {
+                                    item(
+                                        text = { Text(stringResource(R.string.reboot_soft)) },
+                                        onClick = {
+                                            showDropdown = false
+                                            onReboot("soft_reboot")
+                                        },
+                                    )
+                                }
+                                if (userspaceRebootSupported) {
+                                    item(
+                                        text = { Text(stringResource(R.string.reboot_userspace)) },
+                                        onClick = {
+                                            showDropdown = false
+                                            onReboot("userspace")
+                                        },
+                                    )
+                                }
+                            }
+                            group {
+                                item(
+                                    text = { Text(stringResource(R.string.reboot_recovery)) },
+                                    onClick = {
+                                        showDropdown = false
+                                        onReboot("recovery")
+                                    },
+                                )
+                                item(
+                                    text = { Text(stringResource(R.string.reboot_bootloader)) },
+                                    onClick = {
+                                        showDropdown = false
+                                        onReboot("bootloader")
+                                    },
+                                )
+                                item(
+                                    text = { Text(stringResource(R.string.reboot_fastbootd)) },
+                                    onClick = {
+                                        showDropdown = false
+                                        onReboot("fastboot")
+                                    },
+                                )
+                            }
+                            group {
+                                item(
+                                    text = { Text(stringResource(R.string.reboot_download)) },
+                                    onClick = {
+                                        showDropdown = false
+                                        onReboot("download")
+                                    },
+                                )
+                                item(
+                                    text = { Text(stringResource(R.string.reboot_edl)) },
+                                    onClick = {
+                                        showDropdown = false
+                                        onReboot("edl")
+                                    },
                                 )
                             }
                         }
@@ -1067,12 +1068,6 @@ private fun HomeInfoItem(
         repeatDelayMillis = 2_000,
         velocity = 18.dp,
     )
-    val contentScrollState = rememberScrollState()
-    LaunchedEffect(content, contentScrollable) {
-        if (contentScrollable) {
-            contentScrollState.scrollTo(0)
-        }
-    }
     val cardCorners = cardShape as? CornerBasedShape
     val compactCorners = compactShape as? CornerBasedShape
     val expressiveShape = when {
@@ -1140,23 +1135,28 @@ private fun HomeInfoItem(
                 softWrap = false,
                 overflow = TextOverflow.Clip,
             )
-            Text(
-                text = content,
-                modifier = if (contentScrollable) {
-                    Modifier.horizontalScroll(contentScrollState)
-                } else {
-                    marqueeModifier
-                },
-                style = MaterialTheme.typography.bodyMedium,
-                color = if (contentColor == Color.Unspecified) {
-                    LocalContentColor.current
-                } else {
-                    contentColor
-                },
-                maxLines = 1,
-                softWrap = false,
-                overflow = TextOverflow.Clip,
-            )
+            val resolvedContentColor = if (contentColor == Color.Unspecified) {
+                LocalContentColor.current
+            } else {
+                contentColor
+            }
+            if (contentScrollable) {
+                BoundedAutoScrollText(
+                    text = content,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = resolvedContentColor,
+                )
+            } else {
+                Text(
+                    text = content,
+                    modifier = marqueeModifier,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = resolvedContentColor,
+                    maxLines = 1,
+                    softWrap = false,
+                    overflow = TextOverflow.Clip,
+                )
+            }
         }
         trailing?.invoke()
     }

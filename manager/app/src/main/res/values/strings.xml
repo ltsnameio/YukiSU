@@ -259,7 +259,6 @@
     <string name="app_profile_export_to_clipboard">Export to clipboard</string>
     <string name="app_profile_template_export_empty">Cannot find local template to export!</string>
     <string name="app_profile_template_import_success">Imported successfully</string>
-    <string name="app_profile_template_sync">Sync online templates</string>
     <string name="app_profile_template_save_failed">Failed to save template</string>
     <string name="app_profile_template_import_empty">Clipboard is empty!</string>
     <string name="module_changelog_failed">Fetch changelog failed: %s</string>
@@ -444,6 +443,8 @@
     <string name="dynamic_color_summary">Dynamic colours using system themes</string>
     <string name="wallpaper_colors_title" tools:ignore="MissingTranslation">Use custom wallpaper colours</string>
     <string name="wallpaper_colors_summary" tools:ignore="MissingTranslation">Available when dynamic colours are on.</string>
+    <string name="settings_color_style" tools:ignore="MissingTranslation">Color Style</string>
+    <string name="settings_color_spec" tools:ignore="MissingTranslation">Color Spec</string>
     <string name="choose_theme_color">Choose a theme colour</string>
     <string name="color_default">Blue</string>
     <string name="color_green">Green</string>

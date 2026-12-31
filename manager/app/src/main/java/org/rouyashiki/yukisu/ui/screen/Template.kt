@@ -14,7 +14,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Archive
-import androidx.compose.material.icons.filled.Sync
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -40,7 +39,7 @@ import org.rouyashiki.yukisu.R
 import org.rouyashiki.yukisu.Natives
 import org.rouyashiki.yukisu.ui.component.YukiIcon
 import org.rouyashiki.yukisu.ui.component.YukiPullToRefreshBox
-import org.rouyashiki.yukisu.ui.component.clickHapticFeedback
+import org.rouyashiki.yukisu.ui.component.YukiDropdownMenu
 import org.rouyashiki.yukisu.ui.theme.CardStyleProvider.getTopAppBarColors
 import org.rouyashiki.yukisu.ui.theme.CardConfig.cardAlpha
 import org.rouyashiki.yukisu.ui.theme.ExpressiveListGroupMinHeight
@@ -89,9 +88,6 @@ fun AppProfileTemplateScreen(
             }
             TopBar(
                 onBack = dropUnlessResumed { navigator.popBackStack() },
-                onSync = {
-                    scope.launch { viewModel.fetchTemplates(true) }
-                },
                 onImport = {
                     scope.launch {
                         val clipboardText = clipboardManager?.primaryClip?.getItemAt(0)?.text?.toString()
@@ -239,7 +235,6 @@ private fun TemplateItem(
 @Composable
 private fun TopBar(
     onBack: () -> Unit,
-    onSync: () -> Unit = {},
     onImport: () -> Unit = {},
     onExport: () -> Unit = {},
     scrollBehavior: TopAppBarScrollBehavior? = null
@@ -258,35 +253,35 @@ private fun TopBar(
         }
     }
     val actions: @Composable RowScope.() -> Unit = {
-        IconButton(onClick = onSync) {
-            YukiIcon(
-                Icons.Filled.Sync,
-                contentDescription = stringResource(id = R.string.app_profile_template_sync)
-            )
-        }
-
         var showDropdown by remember { mutableStateOf(false) }
-        IconButton(onClick = { showDropdown = true }) {
-            YukiIcon(
-                imageVector = Icons.Filled.Archive,
-                contentDescription = stringResource(id = R.string.app_profile_import_export)
-            )
+        Box {
+            IconButton(onClick = { showDropdown = true }) {
+                YukiIcon(
+                    imageVector = Icons.Filled.Archive,
+                    contentDescription = stringResource(id = R.string.app_profile_import_export)
+                )
+            }
 
-            DropdownMenu(expanded = showDropdown, onDismissRequest = {
-                showDropdown = false
-            }, modifier = Modifier.clickHapticFeedback()) {
-                DropdownMenuItem(text = {
-                    Text(stringResource(id = R.string.app_profile_import_from_clipboard))
-                }, onClick = {
-                    onImport()
-                    showDropdown = false
-                })
-                DropdownMenuItem(text = {
-                    Text(stringResource(id = R.string.app_profile_export_to_clipboard))
-                }, onClick = {
-                    onExport()
-                    showDropdown = false
-                })
+            YukiDropdownMenu(
+                expanded = showDropdown,
+                onDismissRequest = { showDropdown = false },
+            ) {
+                group {
+                    item(
+                        text = { Text(stringResource(id = R.string.app_profile_import_from_clipboard)) },
+                        onClick = {
+                            onImport()
+                            showDropdown = false
+                        },
+                    )
+                    item(
+                        text = { Text(stringResource(id = R.string.app_profile_export_to_clipboard)) },
+                        onClick = {
+                            onExport()
+                            showDropdown = false
+                        },
+                    )
+                }
             }
         }
     }
